@@ -1,4 +1,4 @@
-# Hi, I'm Rao Ahmed!</br>BS Computer Science | Cyber Security Enthusiastic
+# Hi, I'm Rao Ahmed!</br>BS Computer Science | Aspiring Cyber Security Professional | Software Developer | .Net developer | Python Developer
 
 ## Profile
 As a computer science student specializing in cybersecurity, with expertise in Networking, OS, Cybersecurity Fundamentals, Database, AI, Computer Vision, App Development, and Web Development. I am dedicated to learning about cybersecurity tools and vulnerabilities. My goal is to protect digital systems, address threats, and help organizations mitigate cybersecurity risks.
