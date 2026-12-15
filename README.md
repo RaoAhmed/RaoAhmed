@@ -1,4 +1,4 @@
-# Hi, I'm Rao Ahmed!</br>BS Computer Science | Aspiring Cyber Security Professional | Software Developer | .Net developer | Python Developer
+# Hi, I'm Rao Ahmed!</br> Software Developer | Security Researcher | Cybersecurity Engineer
 
 ## Profile
 Detail-oriented **Software Developer** and **Network Engineer** with a growing focus on **Cybersecurity**. Armed with a **Computer Science degree** and hands-on experience in _software development_ using _**C/C++**_, _**Python**_, and _**C#/.NET**_. Proficient in **desktop application development** with **_WPF_**, _**embedded systems programming (Arduino)**_, and **_Linux environments_**.
