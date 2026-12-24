@@ -10,12 +10,7 @@
 </p>
 
 ### 01 / About Me
-```Text
-Computer Science graduate with a strong foundation in computer systems, operating systems, networking, software development, and system security. Experienced in
-building Windows desktop applications, client-server architectures, and low-level software, with knowledge of Windows internals. Developed a range of applications 
-using C# with WPF and MVVM, C/C++, Python, and Go. Interested in computer architecture, hardware-software co-design, and the development of efficient, scalable, and 
-secure computing systems.
-```
+![About Me](./assets/about-me.svg)
 
 **<ins>Key accomplishments includes:</ins>**
 
