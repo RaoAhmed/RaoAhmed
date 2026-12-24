@@ -9,14 +9,18 @@
   <a href="mailto:raoopf@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-### 01 / About Me
+<!-- <div align="center">_______________________________________________________________________________________________________</div> -->
+
+<h3 align="center"> —————————————— 01 / About Me —————————————— </h3>
+
 ![About Me](./assets/about-me.svg)
 
-**<ins>Key accomplishments includes:</ins>**
-
-Developing an **Email Classification System using Python** and **conducting Fraud Analysis for Financial Payment Services** through the **_JPMorgan Chase & CO. Cybersecurity Job Simulation_** program. Possess foundational knowledge in **networking infrastructure** and **security principles**, with practical experience in _network security_, _threat analysis_, and _vulnerability assessment_.
-
-Currently expanding expertise in **cybersecurity** through dedicated _online courses_, _hands-on labs_, and _personal projects_. Seeking opportunities to leverage my diverse technical background in a role that combines software development, networking, and security. _Committed to continuous learning_ and contributing to innovative solutions in today's evolving technological landscape.
+**WHAT I DO**
+- I currently work remotely as a **Cybersecurity Engineer** at Aquarius Saudia, where I strengthen backend security, implement access management and data protection controls, and automate security testing procedures.
+- Previously, I worked as a **Software Engineer** at TEKXS Pvt. Ltd., developing secure, high-performance Windows desktop applications and client-server systems.
+- I have also developed, tested, and simulated proof-of-concept exploits and malware to demonstrate the execution methods, techniques, and tactics they employ.
+- Additionally, I have documented offensive security techniques in articles published on [Medium](https://medium.com/@raoopf).
+- Exploring computer architecture, hardware-software co-design, and efficient, scalable, secure computing systems
 
 **<ins>Technical Focus Areas:</ins>**
 * **Software Development:** _C/C++, Python, C#/.NET, WPF, Embedded Systems_
