@@ -1,7 +1,21 @@
-# Hi, I'm Rao Ahmed!</br> Software Developer | Security Researcher | Cybersecurity Engineer
+<div align="center">
+  <h1 align="center">Hi there, I'm Rao Ahmed Bin Aleem 👋</h1>
+  <h3 align="center">Software Engineer • Cyber Security Engineer • Low-Level Systems & Security Researcher</h3>
+</div>
 
-## Profile
-Detail-oriented **Software Developer** and **Network Engineer** with a growing focus on **Cybersecurity**. Armed with a **Computer Science degree** and hands-on experience in _software development_ using _**C/C++**_, _**Python**_, and _**C#/.NET**_. Proficient in **desktop application development** with **_WPF_**, _**embedded systems programming (Arduino)**_, and **_Linux environments_**.
+<p align="center">
+  <a href="https://www.linkedin.com/in/rao-ahmed-bin-aleem"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://medium.com/@raoopf"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" /></a>
+  <a href="mailto:raoopf@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+
+### 01 / About Me
+```Text
+Computer Science graduate with a strong foundation in computer systems, operating systems, networking, software development, and system security. Experienced in
+building Windows desktop applications, client-server architectures, and low-level software, with knowledge of Windows internals. Developed a range of applications 
+using C# with WPF and MVVM, C/C++, Python, and Go. Interested in computer architecture, hardware-software co-design, and the development of efficient, scalable, and 
+secure computing systems.
+```
 
 **<ins>Key accomplishments includes:</ins>**
 
