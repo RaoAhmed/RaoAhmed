@@ -48,13 +48,12 @@
   <line x1="48" y1="98" x2="1152" y2="98" stroke="#1e293b" stroke-width="1.5" />
 
   
-  <text x="48" y="142" fill="#e2e8f0" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="22.5" font-weight="400" letter-spacing="0.1">
+  <text x="48" y="162" fill="#e2e8f0" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="22.5" font-weight="400" letter-spacing="0.1">
     <tspan x="48" dy="0">Computer Science graduate with a strong foundation in computer systems, operating systems, networking,</tspan>
-    <tspan x="48" dy="34">software development, and system security. Experienced in building Windows desktop applications,</tspan>
-    <tspan x="48" dy="34">client-server architectures, and low-level software, with knowledge of Windows internals. Developed a</tspan>
-    <tspan x="48" dy="34">range of applications using C# with WPF and MVVM, C/C++, Python, and Go. Interested in computer</tspan>
-    <tspan x="48" dy="34">architecture, hardware-software co-design, and the development of efficient, scalable, and secure</tspan>
-    <tspan x="48" dy="34">computing systems.</tspan>
+    <tspan x="48" dy="34">software development, and system security. Graduated Magna Cum Laude with a 3.77 CGPA and earned</tspan>
+    <tspan x="48" dy="34">a Bronze Medal for securing third place. Professional experience includes work as a Software Engineer,</tspan>
+    <tspan x="48" dy="34">Cybersecurity Engineer, and Security Researcher. Particularly interested in computer architecture,</tspan>
+    <tspan x="48" dy="34">hardware–software co-design, and developing efficient, scalable, and secure computing systems.</tspan>
   </text>
 
   
