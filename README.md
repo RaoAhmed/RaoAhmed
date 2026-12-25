@@ -16,11 +16,28 @@
 ![About Me](./assets/about-me.svg)
 
 **WHAT I DO**
-- I currently work remotely as a **Cybersecurity Engineer** at Aquarius Saudia, where I strengthen backend security, implement access management and data protection controls, and automate security testing procedures.
-- Previously, I worked as a **Software Engineer** at TEKXS Pvt. Ltd., developing secure, high-performance Windows desktop applications and client-server systems.
-- I have also developed, tested, and simulated proof-of-concept exploits and malware to demonstrate the execution methods, techniques, and tactics they employ.
-- Additionally, I have documented offensive security techniques in articles published on [Medium](https://medium.com/@raoopf).
-- Exploring computer architecture, hardware-software co-design, and efficient, scalable, secure computing systems
+- Currently working as a **Cybersecurity Engineer**, with previous professional experience as a **Software Developer**.
+- Experienced in designing and developing **custom Windows desktop applications** using **C# for backend development, WPF for frontend development, and the MVVM architectural pattern**.
+- Proficient in developing applications based on **client-server architecture**, with an understanding of network communication and application design.
+- Hands-on experience in building **console-based and network applications using Golang (Go)**.
+- Experienced in developing, testing, and simulating **proof-of-concept (PoC) exploits** to demonstrate cybersecurity vulnerabilities, attack techniques, and malware behavior in controlled environments.
+- Skilled in analyzing and demonstrating **malware tactics, techniques, and execution mechanisms** through practical security research and experimentation.
+- Published technical articles on **[Medium](https://medium.com/@raoopf)**, documenting projects, security research, technical implementations, and practical findings.
+
+<h3 align="center"> —————————— 02 / Featured Projects —————————— </h3>
+
+| Project Name | Description | Tech Stack Used |
+|---|---|---|
+| **Cross-Platform HID Automation Toolkit** | Designed a USB-based automation toolkit using an Arduino Pro Micro with HID capabilities to execute CMD and Bash macros across Windows and Linux. Developed a desktop application featuring script management, an integrated editor, preconfigured scripts, and real-time upload feedback through Arduino CLI integration. Demonstrated potential security risks to air-gapped systems through controlled data transfer experiments. **Developed and tested exclusively in an isolated personal lab environment.** | `C#` `WPF` `Arduino Pro Micro` `ATmega32U4` `Arduino CLI` `C/C++` `CMD` `Bash` `USB HID` |
+| **HASEEN - Automated NCA Compliance Tool** | Contributed to the development of an automated cybersecurity compliance tool aligned with Saudi Arabia's NCA frameworks. Implemented secure identity and access management using Keycloak-based RBAC across FastAPI backend services. Integrated automated SAST, DAST, and container security scanning. Developed multilingual PII detection and sanitization capabilities for English and Arabic datasets. | `Python` `FastAPI` `Keycloak` `RBAC` `Semgrep` `OWASP ZAP` `Trivy` `DevSecOps` `PII Sanitization` |
+| **Command-and-Control (C2) Server** | Designed and developed a multi-client C2 system featuring remote file management, file transfers with progress tracking, client status monitoring, screen sharing, screen recording, screenshot capture, and remote command execution. Built a WPF-based server and Go-based client using concurrent programming and network communication. Integrated SQLite for client data management and explored code obfuscation and anti-virtualization techniques to study malware evasion behavior. **Developed and tested exclusively in an isolated personal lab environment for educational security research.** | `C#` `WPF` `Go (Golang)` `SQLite` `Networking` `Concurrency` `Client-Server Architecture` `Windows` |
+
+<h3 align="center"> —————————— 03 / Professional Experience —————————— </h3>
+
+* [Packet Analysis Using Wireshark](https://github.com/RaoAhmed/Packet-Analysis-Using-Wireshark)
+* [Design And Develop A System To Tighten Access To Sensitive Information](https://github.com/RaoAhmed/Design-and-Develop-a-System-to-Tighten-Access-to-Sensitive-Information)
+* [Spam Or Ham Email Classifier](https://github.com/RaoAhmed/Spam-Or-Ham-Email-Classifier-Using-Logistic-Regression)
+* [Analyze A Large Dataset Of Fraud In Financial Payment Services](https://github.com/RaoAhmed/Analyze-a-Large-Dataset-of-Fraud-in-Financial-Payment-Services)
 
 **<ins>Technical Focus Areas:</ins>**
 * **Software Development:** _C/C++, Python, C#/.NET, WPF, Embedded Systems_
@@ -37,12 +54,6 @@
 * ### Other Certificates
     - **[Qualys Vulnerability Management](https://drive.google.com/file/d/1e1wza0Z0b5gw8iQdgiwu5tJ5Q2gBjLaY/view?usp=sharing)**
     - **[CyberSecurity Hands-On Training Workshop](https://drive.google.com/file/d/1hKR9jKh5AVN4jMp_awvulqRHgAAlbz6N/view?usp=sharing)**
-
-## 👨‍💻 Cyber Security Projects
-* [Packet Analysis Using Wireshark](https://github.com/RaoAhmed/Packet-Analysis-Using-Wireshark)
-* [Design And Develop A System To Tighten Access To Sensitive Information](https://github.com/RaoAhmed/Design-and-Develop-a-System-to-Tighten-Access-to-Sensitive-Information)
-* [Spam Or Ham Email Classifier](https://github.com/RaoAhmed/Spam-Or-Ham-Email-Classifier-Using-Logistic-Regression)
-* [Analyze A Large Dataset Of Fraud In Financial Payment Services](https://github.com/RaoAhmed/Analyze-a-Large-Dataset-of-Fraud-in-Financial-Payment-Services)
 
 ## Skills
 * Linux
