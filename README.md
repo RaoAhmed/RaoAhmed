@@ -90,7 +90,32 @@
   </tr>
 </table>
 
-<h3 align="center"> ————————— 06 / TRAINING & CERTIFICATIONS ————————— </h3>
+<h3 align="center"> ————————— 07 / LEADERSHIP & CO-CURRICULAR ————————— </h3>
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="./" width="300>
+    </td>
+    <td align="center">
+      <img src="./" width="300>
+    </td>
+    <td align="center">
+      <img src="./" width="300>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="./" width="300>
+    </td>
+    <td align="center">
+      <img src="./" width="300>
+    </td>
+    <td align="center">
+      <img src="./" width="300>
+    </td>
+  </tr>
+</table>
 
 **<ins>Technical Focus Areas:</ins>**
 * **Software Development:** _C/C++, Python, C#/.NET, WPF, Embedded Systems_
