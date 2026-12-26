@@ -3,9 +3,9 @@
   <desc id="desc">Bachelor of Science in Computer Science at Institute of Space Technology, November 2021 to August 2025. CGPA 3.77 out of 4.00, Magna Cum Laude, with relevant coursework.</desc>
 
   <rect width="900" height="390" rx="18" fill="#f5f9ff"/>
-  <!-- <rect x="2" y="2" width="896" height="386" rx="16" fill="#ffffff" stroke="#dbe7f5" stroke-width="2"/> -->
-  <rect x="2" y="2" width="896" height="386" rx="16" fill="#ffffff"/>
-  <rect x="2" y="2" width="8" height="386" rx="4" fill="#2563eb"/>
+  <rect x="2" y="2" width="896" height="386" rx="16" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+  <!-- <rect x="2" y="2" width="896" height="386" rx="16" fill="#ffffff"/> -->
+  <!-- <rect x="2" y="2" width="8" height="386" rx="4" fill="#2563eb"/> -->
 
   <g font-family="Arial, Helvetica, sans-serif" transform="translate(0, -40)">
     <!-- <circle cx="55" cy="49" r="24" fill="#dbeafe"/>
