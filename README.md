@@ -53,7 +53,6 @@
 - A comprehensive guide to securing FastAPI endpoints with role-based access control (RBAC) using Keycloak, featuring configuration steps, a code walkthrough, and visuals.
 - **Link:** https://medium.com/@raoopf/fastapi-rbac-with-keycloak-securing-apis-with-keycloak-97d77a8d88d3
 
-
 **Anti-Virtualization Explained: Detecting Hypervisors Through Native WMI Queries**
 - This article illustrates how malicious binaries exploit system metadata via Windows Management Instrumentation (WMI) queries to identify virtual environments, thereby circumventing automated analysis and appearing harmless
 - **Link:** [https://medium.com/@raoopf/fastapi-rbac-with-keycloak-securing-apis-with-keycloak-97d77a8d88d3](https://medium.com/@raoopf/anti-virtualization-explained-detecting-hypervisors-through-native-wmi-queries-ace3903a1e3c)
@@ -64,19 +63,36 @@
 
 **NOTE:** You can read all of my articles here: https://medium.com/@raoopf
 
-<h3 align="center"> ————————————— 05 / SELECTED ARTICLES ————————————— </h3>
-  
-* [Packet Analysis Using Wireshark](https://github.com/RaoAhmed/Packet-Analysis-Using-Wireshark)
-* [Design And Develop A System To Tighten Access To Sensitive Information](https://github.com/RaoAhmed/Design-and-Develop-a-System-to-Tighten-Access-to-Sensitive-Information)
-* [Spam Or Ham Email Classifier](https://github.com/RaoAhmed/Spam-Or-Ham-Email-Classifier-Using-Logistic-Regression)
-* [Analyze A Large Dataset Of Fraud In Financial Payment Services](https://github.com/RaoAhmed/Analyze-a-Large-Dataset-of-Fraud-in-Financial-Payment-Services)
+<h3 align="center"> ————————— 06 / TRAINING & CERTIFICATIONS ————————— </h3>
 
-**<ins>Technical Focus Areas:</ins>**
-* **Software Development:** _C/C++, Python, C#/.NET, WPF, Embedded Systems_
-* **Network Engineering:** _Infrastructure Design, Network Protocols, Linux Systems_
-* **Cybersecurity:** _Network Security, Threat Analysis, Vulnerability Assessment_
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="./assets/image1.png" width="200" alt="Image 1">
+    </td>
+    <td align="center">
+      <img src="./assets/image2.png" width="200" alt="Image 2">
+    </td>
+    <td align="center">
+      <img src="./assets/image3.png" width="200" alt="Image 3">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="./assets/image4.png" width="200" alt="Image 4">
+    </td>
+    <td align="center">
+      <img src="./assets/image5.png" width="200" alt="Image 5">
+    </td>
+    <td align="center">
+      <img src="./assets/image6.png" width="200" alt="Image 6">
+    </td>
+  </tr>
+</table>
 
-## Certifications
+- **Vulnerability Management** — Qualys
+- **Cybersecurity Job Simulation** — J.P. Morgan Chase & Co. (via Forage)
+
 * ### Forage
   - **[JPMorgan Chase & Co. Cybersecurity Job Simulation](https://drive.google.com/file/d/1x8bKmVVT3Os324RtbeYOTWBkw2PBDZwW/view?usp=drive_link)**
 * ### Udemy
@@ -86,6 +102,12 @@
 * ### Other Certificates
     - **[Qualys Vulnerability Management](https://drive.google.com/file/d/1e1wza0Z0b5gw8iQdgiwu5tJ5Q2gBjLaY/view?usp=sharing)**
     - **[CyberSecurity Hands-On Training Workshop](https://drive.google.com/file/d/1hKR9jKh5AVN4jMp_awvulqRHgAAlbz6N/view?usp=sharing)**
+
+
+**<ins>Technical Focus Areas:</ins>**
+* **Software Development:** _C/C++, Python, C#/.NET, WPF, Embedded Systems_
+* **Network Engineering:** _Infrastructure Design, Network Protocols, Linux Systems_
+* **Cybersecurity:** _Network Security, Threat Analysis, Vulnerability Assessment_
 
 ## Skills
 * Linux
@@ -104,10 +126,6 @@
 *  Nmap
 *  Hydra
 
-## Popular Blogs
-* [Say Hello To Wireshark: A beginner-friendly blog about the packet analyzer](https://medium.com/@raoopf/say-hello-to-wireshark-7b6ebb9107c3)
-* [How To gain A Reverse Shell Using NetCat](https://medium.com/@raoopf/how-to-gain-a-reverse-shell-using-netcat-00cb27c9d270)
-
 <h2> 🤳 Connect with me:</h2>
 
 [<img align="left" alt="RaoAhmed | gmail" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/gmail.svg" />][gmail] raoop@gmail.com
@@ -121,18 +139,3 @@
 [linkedin]: www.linkedin.com/in/rao-ahmed-bin-aleem
 
 [Medium]: https://medium.com/@raoopf
-
-<!--
-**RaoAhmed/RaoAhmed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
