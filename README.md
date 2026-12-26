@@ -68,41 +68,29 @@
 <table align="center">
   <tr>
     <td align="center">
-      <img src="./assets/image1.png" width="200" alt="Image 1">
+      <img src="./assets/Cybersecurity_Job_Simulation.png" width="300" alt="Image 1">
     </td>
     <td align="center">
-      <img src="./assets/image2.png" width="200" alt="Image 2">
+      <img src="./assets/Vulnerability_Management.png" width="300" alt="Image 2">
     </td>
     <td align="center">
-      <img src="./assets/image3.png" width="200" alt="Image 3">
+      <img src="./assets/Cybersecurity_Workshop.png" width="300" alt="Image 3">
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="./assets/image4.png" width="200" alt="Image 4">
+      <img src="./assets/OSINT_Content_Discovery.png" width="300" alt="Image 4">
     </td>
     <td align="center">
-      <img src="./assets/image5.png" width="200" alt="Image 5">
+      <img src="./assets/Applied_Cryptography_with_Python.jpg" width="300" alt="Image 5">
     </td>
     <td align="center">
-      <img src="./assets/image6.png" width="200" alt="Image 6">
+      <img src="./assets/Bash_Scripting_Basic.jpg" width="300" alt="Image 6">
     </td>
   </tr>
 </table>
 
-- **Vulnerability Management** — Qualys
-- **Cybersecurity Job Simulation** — J.P. Morgan Chase & Co. (via Forage)
-
-* ### Forage
-  - **[JPMorgan Chase & Co. Cybersecurity Job Simulation](https://drive.google.com/file/d/1x8bKmVVT3Os324RtbeYOTWBkw2PBDZwW/view?usp=drive_link)**
-* ### Udemy
-    - **[Bash Scripting Basic](https://drive.google.com/file/d/1t6Zdxh9OdgbjGCHsF2gXQtB4OrCfsZ-r/view?usp=sharing)**
-    - **[Applied Cryptography with Python](https://www.udemy.com/certificate/UC-42768cd3-53b4-4b4e-9800-f68d66b796ca/)**
-    - **[OSINT: Content Discovery](https://www.udemy.com/certificate/UC-22ce8d90-b1cd-4866-9a30-6d01900a2f8f/)**
-* ### Other Certificates
-    - **[Qualys Vulnerability Management](https://drive.google.com/file/d/1e1wza0Z0b5gw8iQdgiwu5tJ5Q2gBjLaY/view?usp=sharing)**
-    - **[CyberSecurity Hands-On Training Workshop](https://drive.google.com/file/d/1hKR9jKh5AVN4jMp_awvulqRHgAAlbz6N/view?usp=sharing)**
-
+<h3 align="center"> ————————— 06 / TRAINING & CERTIFICATIONS ————————— </h3>
 
 **<ins>Technical Focus Areas:</ins>**
 * **Software Development:** _C/C++, Python, C#/.NET, WPF, Embedded Systems_
