@@ -47,8 +47,25 @@
   <img src="./assets/education.svg" alt="Education">
 </p>
 
-<h3 align="center"> —————————————— 05 / EDUCATION —————————————— </h3>
+<h3 align="center"> ————————————— 05 / SELECTED ARTICLES ————————————— </h3>
 
+**FastAPI RBAC with Keycloak: Securing APIs with Keycloak**
+- A comprehensive guide to securing FastAPI endpoints with role-based access control (RBAC) using Keycloak, featuring configuration steps, a code walkthrough, and visuals.
+- **Link:** https://medium.com/@raoopf/fastapi-rbac-with-keycloak-securing-apis-with-keycloak-97d77a8d88d3
+
+
+**Anti-Virtualization Explained: Detecting Hypervisors Through Native WMI Queries**
+- This article illustrates how malicious binaries exploit system metadata via Windows Management Instrumentation (WMI) queries to identify virtual environments, thereby circumventing automated analysis and appearing harmless
+- **Link:** [https://medium.com/@raoopf/fastapi-rbac-with-keycloak-securing-apis-with-keycloak-97d77a8d88d3](https://medium.com/@raoopf/anti-virtualization-explained-detecting-hypervisors-through-native-wmi-queries-ace3903a1e3c)
+
+**Advance DLL Injection: Remote Function Calls And Passing Data**
+- This article explains why the legacy remote-function-call method of loading a DLL into an injector via the LoadLibrary() API fails in DLL injection, and describes how I addressed this issue by injecting the DLL into the injector.
+- **Link:** https://medium.com/@raoopf/advance-dll-injection-remote-function-calls-and-passing-data-92313e62ce52
+
+**NOTE:** You can read all of my articles here: https://medium.com/@raoopf
+
+<h3 align="center"> ————————————— 05 / SELECTED ARTICLES ————————————— </h3>
+  
 * [Packet Analysis Using Wireshark](https://github.com/RaoAhmed/Packet-Analysis-Using-Wireshark)
 * [Design And Develop A System To Tighten Access To Sensitive Information](https://github.com/RaoAhmed/Design-and-Develop-a-System-to-Tighten-Access-to-Sensitive-Information)
 * [Spam Or Ham Email Classifier](https://github.com/RaoAhmed/Spam-Or-Ham-Email-Classifier-Using-Logistic-Regression)
