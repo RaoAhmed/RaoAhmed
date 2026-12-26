@@ -24,7 +24,11 @@
 - Skilled in analyzing and demonstrating **malware tactics, techniques, and execution mechanisms** through practical security research and experimentation.
 - Published technical articles on **[Medium](https://medium.com/@raoopf)**, documenting projects, security research, technical implementations, and practical findings.
 
+<br><br>
+
 <h3 align="center"> —————————— 02 / Featured Projects —————————— </h3>
+
+<br><br>
 
 | Project Name | Description | Tech Stack Used |
 |---|---|---|
@@ -32,7 +36,11 @@
 | **HASEEN - Automated NCA Compliance Tool** | Contributed to the development of an automated cybersecurity compliance tool aligned with Saudi Arabia's NCA frameworks. Implemented secure identity and access management using Keycloak-based RBAC across FastAPI backend services. Integrated automated SAST, DAST, and container security scanning. Developed multilingual PII detection and sanitization capabilities for English and Arabic datasets. | `Python` `FastAPI` `Keycloak` `RBAC` `Semgrep` `OWASP ZAP` `Trivy` `DevSecOps` `PII Sanitization` |
 | **Command-and-Control (C2) Server** | Designed and developed a multi-client C2 system featuring remote file management, file transfers with progress tracking, client status monitoring, screen sharing, screen recording, screenshot capture, and remote command execution. Built a WPF-based server and Go-based client using concurrent programming and network communication. Integrated SQLite for client data management and explored code obfuscation and anti-virtualization techniques to study malware evasion behavior. **Developed and tested exclusively in an isolated personal lab environment for educational security research.** | `C#` `WPF` `Go (Golang)` `SQLite` `Networking` `Concurrency` `Client-Server Architecture` `Windows` |
 
+<br><br>
+
 <h3 align="center"> —————————— 03 / Professional Experience —————————— </h3>
+
+<br><br>
 
 | Organization | Role | Duration | Description | Website |
 |---|---|---|---|---|
@@ -41,13 +49,21 @@
 | **Inter-Services Public Relations (ISPR)** | Intern | Jul 2024 – Aug 2024 | Participated in expert-led sessions covering international relations, current affairs, technology, cybersecurity, and AI, gaining insights into the intersection of emerging technologies and national security challenges. | https://ispr.gov.pk/ |
 | **Pak Datacom** | IT Intern | Aug 2023 – Sep 2023 | Diagnosed and resolved hardware, software, and IT issues to maintain operational continuity. Provided Tier 1 technical support and coordinated technical meetings to improve day-to-day workflows. | https://pakdatacom.com.pk/ |
 
+<br><br>
+
 <h3 align="center"> —————————————— 04 / EDUCATION —————————————— </h3>
+
+<br><br>
 
 <p align="center">
   <img src="./assets/education.svg" alt="Education">
 </p>
 
+<br><br>
+
 <h3 align="center"> ————————————— 05 / SELECTED ARTICLES ————————————— </h3>
+
+<br><br>
 
 **FastAPI RBAC with Keycloak: Securing APIs with Keycloak**
 - A comprehensive guide to securing FastAPI endpoints with role-based access control (RBAC) using Keycloak, featuring configuration steps, a code walkthrough, and visuals.
@@ -63,7 +79,11 @@
 
 **NOTE:** You can read all of my articles here: https://medium.com/@raoopf
 
+<br><br>
+
 <h3 align="center"> ————————— 06 / TRAINING & CERTIFICATIONS ————————— </h3>
+
+<br><br>
 
 <table align="center">
   <tr>
@@ -90,7 +110,11 @@
   </tr>
 </table>
 
+<br><br>
+
 <h3 align="center"> ————————— 07 / LEADERSHIP & CO-CURRICULAR ————————— </h3>
+
+<br><br>
 
 <table>
   <tr>
@@ -121,6 +145,8 @@
     </td>
   </tr>
 </table>
+
+<br><br>
 
 <h3 align="center"> —————————————— 08 / Let's Connect —————————————— </h3>
 
