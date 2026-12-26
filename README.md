@@ -43,15 +43,9 @@
 
 <h3 align="center"> —————————————— 04 / EDUCATION —————————————— </h3>
 
-![Education](./assets/education.svg)
-
-### Bachelor of Science in Computer Science
-**Institute of Space Technology (IST), Islamabad**  
-📅 November 2021 – August 2025  
-🏅 **CGPA:** 3.77/4.00 | **Magna Cum Laude**
-
-**Relevant Coursework:**  
-Information Security • Network Security • Computer Networks • Operating Systems • Parallel & Distributed Computing • Artificial Intelligence • Big Data Analysis • Software Engineering • Database Management • Object-Oriented Programming • Data Structures & Algorithms • ICT
+<p align="center">
+  <img src="./assets/education.svg" alt="Education">
+</p>
 
 <h3 align="center"> —————————————— 05 / EDUCATION —————————————— </h3>
 
