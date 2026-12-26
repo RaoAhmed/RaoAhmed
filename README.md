@@ -43,6 +43,8 @@
 
 <h3 align="center"> —————————————— 04 / EDUCATION —————————————— </h3>
 
+![Education](./assets/education.svg)
+
 ### Bachelor of Science in Computer Science
 **Institute of Space Technology (IST), Islamabad**  
 📅 November 2021 – August 2025  
