@@ -34,6 +34,25 @@
 
 <h3 align="center"> —————————— 03 / Professional Experience —————————— </h3>
 
+| Organization | Role | Duration | Description | Website |
+|---|---|---|---|---|
+| **Aquarius Saudia** | Cybersecurity Engineer | Jul 2026 – Present | Enhanced backend security by implementing access management and data protection controls, while automating security testing procedures to strengthen application security. | https://aq-ksa.com/ |
+| **TEKXS Pvt. Ltd.** | Software Engineer | Oct 2025 – Sep 2026 | Designed, developed, and deployed custom Windows desktop applications. Engineered and maintained secure, high-performance client-server architectures supporting critical infrastructure and data workflows. | https://tekxs.com/ |
+| **Inter-Services Public Relations (ISPR)** | Intern | Jul 2024 – Aug 2024 | Participated in expert-led sessions covering international relations, current affairs, technology, cybersecurity, and AI, gaining insights into the intersection of emerging technologies and national security challenges. | https://ispr.gov.pk/ |
+| **Pak Datacom** | IT Intern | Aug 2023 – Sep 2023 | Diagnosed and resolved hardware, software, and IT issues to maintain operational continuity. Provided Tier 1 technical support and coordinated technical meetings to improve day-to-day workflows. | https://pakdatacom.com.pk/ |
+
+<h3 align="center"> —————————————— 04 / EDUCATION —————————————— </h3>
+
+### Bachelor of Science in Computer Science
+**Institute of Space Technology (IST), Islamabad**  
+📅 November 2021 – August 2025  
+🏅 **CGPA:** 3.77/4.00 | **Magna Cum Laude**
+
+**Relevant Coursework:**  
+Information Security • Network Security • Computer Networks • Operating Systems • Parallel & Distributed Computing • Artificial Intelligence • Big Data Analysis • Software Engineering • Database Management • Object-Oriented Programming • Data Structures & Algorithms • ICT
+
+<h3 align="center"> —————————————— 05 / EDUCATION —————————————— </h3>
+
 * [Packet Analysis Using Wireshark](https://github.com/RaoAhmed/Packet-Analysis-Using-Wireshark)
 * [Design And Develop A System To Tighten Access To Sensitive Information](https://github.com/RaoAhmed/Design-and-Develop-a-System-to-Tighten-Access-to-Sensitive-Information)
 * [Spam Or Ham Email Classifier](https://github.com/RaoAhmed/Spam-Or-Ham-Email-Classifier-Using-Logistic-Regression)
