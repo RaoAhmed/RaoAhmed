@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390" role="img" aria-labelledby="title desc">
+  <title id="title">Education - Rao Ahmed</title>
+  <desc id="desc">Bachelor of Science in Computer Science at Institute of Space Technology, November 2021 to August 2025. CGPA 3.77 out of 4.00, Magna Cum Laude, with relevant coursework.</desc>
+
+  <rect width="900" height="390" rx="18" fill="#f5f9ff"/>
+  <rect x="2" y="2" width="896" height="386" rx="16" fill="#ffffff" stroke="#dbe7f5" stroke-width="2"/>
+  <rect x="2" y="2" width="8" height="386" rx="4" fill="#2563eb"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <circle cx="55" cy="49" r="24" fill="#dbeafe"/>
+    <g transform="translate(38 35)" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linejoin="round">
+      <path d="M0 8 L17 0 L34 8 L17 16 Z"/>
+      <path d="M7 12 V23 Q17 30 27 23 V12"/>
+      <path d="M34 8 V23"/>
+    </g>
+
+    <text x="94" y="56" font-size="26" font-weight="700" fill="#142d50">Education</text>
+    <line x1="32" y1="88" x2="868" y2="88" stroke="#e2e8f0"/>
+
+    <text x="34" y="125" font-size="23" font-weight="700" fill="#172b4d">Bachelor of Science in Computer Science</text>
+    <text x="34" y="154" font-size="17" font-weight="600" fill="#2563eb">Institute of Space Technology (IST), Islamabad</text>
+
+    <rect x="34" y="173" width="226" height="32" rx="16" fill="#eff6ff"/>
+    <text x="49" y="194" font-size="14" font-weight="600" fill="#1e40af">Nov 2021 – Aug 2025</text>
+
+    <rect x="274" y="173" width="171" height="32" rx="16" fill="#ecfdf5"/>
+    <text x="290" y="194" font-size="14" font-weight="700" fill="#047857">CGPA: 3.77 / 4.00</text>
+
+    <rect x="459" y="173" width="163" height="32" rx="16" fill="#fffbeb"/>
+    <text x="476" y="194" font-size="14" font-weight="700" fill="#92400e">Magna Cum Laude</text>
+
+    <line x1="34" y1="224" x2="866" y2="224" stroke="#e2e8f0"/>
+
+    <text x="34" y="254" font-size="17" font-weight="700" fill="#172b4d">Relevant Coursework</text>
+
+    <g font-size="14" fill="#334155">
+      <circle cx="41" cy="281" r="4" fill="#2563eb"/>
+      <text x="55" y="286">Information Security</text>
+
+      <circle cx="262" cy="281" r="4" fill="#2563eb"/>
+      <text x="276" y="286">Network Security</text>
+
+      <circle cx="483" cy="281" r="4" fill="#2563eb"/>
+      <text x="497" y="286">Computer Networks</text>
+
+      <circle cx="704" cy="281" r="4" fill="#2563eb"/>
+      <text x="718" y="286">Operating Systems</text>
+
+      <circle cx="41" cy="314" r="4" fill="#2563eb"/>
+      <text x="55" y="319">Parallel &amp; Distributed Computing</text>
+
+      <circle cx="333" cy="314" r="4" fill="#2563eb"/>
+      <text x="347" y="319">Artificial Intelligence</text>
+
+      <circle cx="562" cy="314" r="4" fill="#2563eb"/>
+      <text x="576" y="319">Big Data Analysis</text>
+
+      <circle cx="41" cy="347" r="4" fill="#2563eb"/>
+      <text x="55" y="352">Software Engineering</text>
+
+      <circle cx="247" cy="347" r="4" fill="#2563eb"/>
+      <text x="261" y="352">Database Management</text>
+
+      <circle cx="476" cy="347" r="4" fill="#2563eb"/>
+      <text x="490" y="352">OOP</text>
+
+      <circle cx="578" cy="347" r="4" fill="#2563eb"/>
+      <text x="592" y="352">DSA</text>
+
+      <circle cx="683" cy="347" r="4" fill="#2563eb"/>
+      <text x="697" y="352">ICT</text>
+    </g>
+  </g>
+</svg>
